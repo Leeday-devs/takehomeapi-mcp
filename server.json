@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Leeday-devs/takehomeapi",
+  "title": "TakeHome API",
+  "description": "Verified UK take-home pay: income tax, NI, student loans, pensions, with GOV.UK sources.",
+  "version": "1.0.1",
+  "websiteUrl": "https://takehomeapi.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.takehomeapi.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your TakeHome API key>. Free key at https://takehomeapi.com/pricing. Not needed for get_tax_rates.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://takehomeapi.com/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://takehomeapi.com/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "takehome": {
+      "url": "https://api.takehomeapi.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_TAKEHOME_API_KEY"
+      }
+    }
+  }
+}

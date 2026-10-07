@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "takehome": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://api.takehomeapi.com/mcp",
+        "--header",
+        "Authorization:${TAKEHOME_AUTH}"
+      ],
+      "env": {
+        "TAKEHOME_AUTH": "Bearer YOUR_TAKEHOME_API_KEY"
+      }
+    }
+  }
+}
