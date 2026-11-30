@@ -12,7 +12,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <your TakeHome API key>. Free key at https://takehomeapi.com/pricing. Not needed for get_tax_rates.",
+          "description": "Optional. Bearer <your TakeHome API key>. The tools work without a key up to a shared free daily allowance; send a key for guaranteed access. Free key: 500 calls a month at https://takehomeapi.com/pricing.",
           "isRequired": false,
           "isSecret": true
         }
