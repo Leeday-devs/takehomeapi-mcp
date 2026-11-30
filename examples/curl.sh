@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Get a free key at https://takehomeapi.com/pricing, then: export TAKEHOME_API_KEY=thk_live_...
+# Free key (500 calls a month) at https://takehomeapi.com/pricing, then: export TAKEHOME_API_KEY=thk_live_...
 
 # Rates for a tax year (free, no key)
 curl "https://api.takehomeapi.com/v1/rates?taxYear=2026-27"

@@ -1,4 +1,4 @@
-# python examples/python.py   (pip install requests; set TAKEHOME_API_KEY first)
+# python examples/python.py   (pip install requests; set TAKEHOME_API_KEY — a free key is 500 calls a month)
 import os
 import requests
 

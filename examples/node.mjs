@@ -1,4 +1,4 @@
-// node examples/node.mjs   (Node 18+; set TAKEHOME_API_KEY first)
+// node examples/node.mjs   (Node 18+; set TAKEHOME_API_KEY — a free key is 500 calls a month)
 const res = await fetch("https://api.takehomeapi.com/v1/take-home", {
   method: "POST",
   headers: { "Content-Type": "application/json", "X-API-Key": process.env.TAKEHOME_API_KEY },

@@ -23,12 +23,12 @@ This repository holds the public listing, connection examples and [MCP Registry]
 |---|---|
 | **Endpoint** | `https://api.takehomeapi.com/mcp` |
 | **Transport** | Streamable HTTP (remote) |
-| **Auth** | `Authorization: Bearer <your key>` — optional for `get_tax_rates`, required for the calculators |
+| **Auth** | Optional. The tools work without a key up to a shared free daily allowance. For guaranteed access, `Authorization: Bearer <your key>` |
 | **Registry name** | `io.github.Leeday-devs/takehomeapi` |
 
-Get a free key (100 calls a month) at **https://takehomeapi.com/pricing**.
+A free key includes 500 calls a month: **https://takehomeapi.com/pricing**.
 
-**Cursor, Windsurf, VS Code and other clients that support remote servers with headers** — see [`examples/mcp.json`](examples/mcp.json):
+**Cursor, Windsurf, VS Code and other clients that support remote servers** — see [`examples/mcp.json`](examples/mcp.json). Leave out `headers` for the shared free daily allowance. With a key:
 
 ```json
 {
@@ -41,7 +41,7 @@ Get a free key (100 calls a month) at **https://takehomeapi.com/pricing**.
 }
 ```
 
-**Claude Desktop** — via [`mcp-remote`](https://www.npmjs.com/package/mcp-remote), see [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json).
+**Claude Desktop** — via [`mcp-remote`](https://www.npmjs.com/package/mcp-remote), see [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json). The bearer token is optional.
 
 ### Tools
 
@@ -50,6 +50,8 @@ Get a free key (100 calls a month) at **https://takehomeapi.com/pricing**.
 | `get_tax_rates` | Every rate and threshold for a tax year | Free, no key |
 | `calculate_take_home` | Full breakdown for one salary: tax band by band, NI, student loan, pension, HICBC, net pay per year/month/week, effective and marginal rate, sources and assumptions | 1 call |
 | `compare_take_home` | 2–5 scenarios side by side (a pay rise, a pension change, moving to Scotland) with the difference from the first | 1 call |
+
+With a key, `calculate_take_home` and `compare_take_home` each count as one call. Without a key they still run, up to the shared free daily allowance.
 
 ## REST API
 
@@ -98,7 +100,7 @@ More examples: [`examples/curl.sh`](examples/curl.sh), [`examples/node.mjs`](exa
 
 | | |
 |---|---|
-| Free | 100 calls / month |
+| Free | 500 calls a month |
 | Starter | £15 / month — 5,000 calls |
 | Pro | £49 / month — 50,000 calls |
 | Business | £149 / month — 250,000 calls |
